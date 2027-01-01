@@ -24,6 +24,6 @@ jobs:
         with:
           # zizmor: ignore[artipacked] no archive; needed for git
           persist-credentials: true
-      - uses: danielparks/github-actions/prek-auto-update@2f6c98c73f0a8130d737500b59a0fddf749b484d # v1.1.1
+      - uses: danielparks/github-actions/prek-auto-update@e0c79c0bb8c0dd546262c519b83d2d13b91e9715 # v1.1.2
         with:
           token: ${{ secrets.AUTO_UPDATE_TOKEN }}
